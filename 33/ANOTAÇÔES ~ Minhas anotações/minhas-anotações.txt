@@ -1,0 +1,57 @@
+- Prompt de Comando | CMD
+- Terminal 
+- Windows PowerShell
+- VS Code | Visual Studio Code
+- Setença de Codigo
+- Bloco de Codigo
+- Vareavel | let | var
+- Comentario de codigo
+- Typeoff | true/false | Tipo numericos/number, boolean e string (Vamos usar muito no começo string e valor numerico)
+// so de obs que o boolean é o true e false, o number é numeros e o string é texto tipo ("Tipo assim")
+
+- Const = Constante // é uma vareavel constante sem possibilidades de alterar ela, ja com o let consigo alterar sempre a vareavel de acordo que vou digitando
+// so de obs que ele falou pra criar mais const do que let, se precisar alterar algo ai muda pra let
+
+- O vezes 'x' é isso '*'
+- area de circuferencia PI * raio * raio (ou nomeVareavel * nomeVareavel)
+- PI | Math.PI
+- entrando em algoritmo e saindo do iniciando programação
+- algoritmo
+- estrutura de dados
+- operações: logicas - relacional - aritmetia - atribuição
+- Organização Básica de um codigo JS (já tinha estudado no inicando programação, então já aprendi antes)
+- Comentario de codigo (Já vi no iniciando programação, também já aprendi antes)
+- var, let e const de novo
+- tipagem Fraca
+- falando tambem sobre escolher bons nomes
+- Tipo Number
+- operação aritmetia
+// so de obs mais essas duas coisas abaixo é pra usar junto e ao lado da vareavel ou constante
+- IsInteger | para falar se o numero é inteiro 'true' ou se não é 'false'
+ao lado de codigos como Number.isInteger ou String.IsInteger
+- ToFixed | quantidade para imprimir tipo se tiver 3.1456 e eu colocar 2 vai so 3.14
+ao lado do nome da vareavel ou const como: VareavelName.toFixed(2)) esse 2 é a quantidade de casas decimais que quer que imprima
+- toString | Valor padrao mais se colocar algum numero vira valor binario
+- Cuidados number
+- Especificações java script
+- Math | Ja tinha aprendido lá em cima sozinho com meu assistente que me ensinou sem querer mais isso foi bom
+- String | Cadeia de caracteres com ' OU "
+- .charAlt(4)
+- .charCodeAt(3)
+- .indexOf(3)
+- .substring(1)
+- .concat = a mesma coisa do '+'
+- /\w/g - ou sem o g de global
+| so de obs pratodos osobs no zap zap aqui são mais nomes e estudos
+- /\d/g - ou sem o g de global
+- .split | um ARREI
+- Template strings
+- expreção dentro de um template string começa com ${}
+- tipo boolean |verdadeiros e falsos, true e falso
+- [!] - não - true
+- [!!] - não, não - false
+- !!'VareavelName'
+- 
+- 
+- 
+- 
